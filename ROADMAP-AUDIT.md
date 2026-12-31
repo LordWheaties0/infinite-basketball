@@ -1,17 +1,18 @@
-# Infinite Basketball 10.3 roadmap audit
+# Infinite Basketball 10.4 roadmap audit
 
-Scope is the Version 10.3 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. This is a code inventory, not acceptance testing of future milestones.
+Scope is the Version 10.4 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. This is a code inventory, not acceptance testing of future milestones.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
 | 10.0 Release gate | Partial | guide100 and check98 provide role guides and deterministic checks. Device and recovery sign-off remains open. |
 | 10.1 Medical Redshirts | Completed | offerMedical101 checks early injury and appearances. decideMedical101 and rehabDay101 stage recovery. annual preserves eligibility. |
-| 10.1 Save recovery | Partial | recovery100 and restore100 keep one manual IndexedDB copy and restore into a new slot. No named revision chain or automatic pre-upgrade rollback. |
+| 10.1 Save recovery | Completed | Save Vault stores named and automatic pre-upgrade IndexedDB snapshots. Restore keeps the source and creates a separate timeline. The original quick copy remains available. |
 | 10.2 Persistent Reputation Tags | Completed | earn102, gameTags102 and seasonTags102 update athlete records. Profiles, offers, NIL and annual snapshots use them. |
-| 10.2 Concurrent timelines | Partial | branch4 clones a save. The storage listener pauses stale tabs and save5 checks other100. No ancestry, atomic writer lock or conflict picker. |
+| 10.2 Concurrent timelines | Partial | save5 serializes writers, commit104 checks the loaded revision and conflict104 pauses stale tabs. Export preserves a divergent timeline. No automatic merge or ancestry picker. |
 | 10.3 Offline installation | Completed | manifest.webmanifest and sw.js provide installation, scoped shell caching and offline navigation. install103 shows readiness and prompts for updates. Physical iOS and Android acceptance remains unverified. |
-| 10.4 Account pairing | Open | Local saves only. No account binding or revocation. |
-| 10.5 Conflict-safe sync | Open | Local export and stale-tab protection do not transfer revisions between devices. |
+| 10.4 Local Save Vault & device pairing | Completed | Saves → Save Vault creates named checkpoints and portable, local-only transfers. Older timelines are backed up before migration to schema 7. |
+| 10.4 Optional account pairing | Partial | Optional account pairing is implemented as local device transfer. Save Vault exports a checksum-verified file or text code. No server account, identity binding, revocation or background sync. |
+| 10.5 Conflict-safe sync | Open | Manual bundles copy one timeline. No synchronized revision graph or branch picker. |
 | 10.6 Mobile packages | Open | Responsive page only. No native packaging or suspension checkpoint flow found. |
 | 10.7 Accessible courts | Partial | toggle96, text recaps, shortcut keys and reduced-motion defaults exist. No complete narrated possession sequence found. |
 | 10.8 Simulation profiling | Partial | worker93, slice8 and device94 expose progress, stops and storage size. Missing elapsed-time profiling and lazy film indexes. |
@@ -46,7 +47,7 @@ Scope is the Version 10.3 game and offline shell and its embedded roadmap. Funct
 | 13.7 International registration | Partial | register86 and duty86 handle staff selections, travel and club absences. Missing player choice between competing finals. |
 | 13.8 Promotion and relegation | Open | No club movement between tiers with contract repricing. |
 | 13.9 Ownership politics | Partial | build86 and sponsor86 cover investment and sponsors. No board votes or bond financing. |
-| 14.0 Living / Dynamic Basketball Economy | Partial | era varies NIL, foreign and pro pay, position demand, hot regions and caps by seed and year. offer4 applies market conditions. gate86 and settle86 account for gates and sponsors. Missing feedback from draft supply, media rights and transfer fees into regional wages. |
+| 14.0 Living / Dynamic Basketball Economy | Completed | cycle104 combines draft supply, unclaimed prospects, three-year media rights, gate receipts and paid fees. Regional offers, NIL, club caps, contract prices and sponsor payouts respond. Market watch shows all four roles the inputs and resulting rates. |
 | 14.1 Staff careers | Partial | branch4 supports role changes. Missing dedicated scout and agent careers. |
 | 14.2 Legacy networks | Partial | succession and promote88 preserve mentor effects and staff changes. Missing linked multigeneration family identities. |
 | 14.3 Rivalries | Partial | rivals8 tracks margins and close games. earn102 creates headlines. No fact and rumor model with relationship decay. |
