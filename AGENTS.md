@@ -8,7 +8,7 @@
 
 ## Build the game
 
-Run `make build` from the repository root on every build, including after the last game edit and before verification. It overwrites `index.html` with `Infinite-Basketball-10.0-RC.html` and checks that they match byte for byte. Never edit `index.html` separately. Include the updated mirror in the same commit as the source. Stop if the build fails.
+Run `make build` from the repository root on every build, including after the last game edit and before verification. It overwrites `index.html` with `Infinite-Basketball-10.0-RC.html` and checks that they match byte for byte. Never edit `index.html` separately. Include the generated sw.js shell revision and updated mirror in the same commit as the source. Stop if the build fails.
 
 ## Verify before publishing
 
