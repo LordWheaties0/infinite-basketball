@@ -6,6 +6,10 @@
 - Preserve every existing feature, Roadmap item, Help entry and the US/metric toggle.
 - Keep local device saves compatible. Preserve existing storage keys and support older save formats. Never clear user data during testing or migration.
 
+## Build the game
+
+Run `make build` from the repository root on every build, including after the last game edit and before verification. It overwrites `index.html` with `Infinite-Basketball-10.0-RC.html` and checks that they match byte for byte. Never edit `index.html` separately. Include the updated mirror in the same commit as the source. Stop if the build fails.
+
 ## Verify before publishing
 
 Run the full syntax and runtime checks after each change.
