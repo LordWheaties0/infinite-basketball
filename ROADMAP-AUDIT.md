@@ -1,6 +1,6 @@
-# Infinite Basketball 10.4 roadmap audit
+# Infinite Basketball 11.0 roadmap audit
 
-Scope is the Version 10.4 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. This is a code inventory, not acceptance testing of future milestones.
+Scope is the Version 11.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
@@ -8,25 +8,25 @@ Scope is the Version 10.4 game and offline shell and its embedded roadmap. Funct
 | 10.1 Medical Redshirts | Completed | offerMedical101 checks early injury and appearances. decideMedical101 and rehabDay101 stage recovery. annual preserves eligibility. |
 | 10.1 Save recovery | Completed | Save Vault stores named and automatic pre-upgrade IndexedDB snapshots. Restore keeps the source and creates a separate timeline. The original quick copy remains available. |
 | 10.2 Persistent Reputation Tags | Completed | earn102, gameTags102 and seasonTags102 update athlete records. Profiles, offers, NIL and annual snapshots use them. |
-| 10.2 Concurrent timelines | Partial | save5 serializes writers, commit104 checks the loaded revision and conflict104 pauses stale tabs. Export preserves a divergent timeline. No automatic merge or ancestry picker. |
+| 10.2 Concurrent timelines | Completed | lineage11 and revise11 retain branch identity, the fork revision and 64 recent parent revisions. compareTab11 snapshots a stale tab and compares it against current disk state before resolution. |
 | 10.3 Offline installation | Completed | manifest.webmanifest and sw.js provide installation, scoped shell caching and offline navigation. install103 shows readiness and prompts for updates. Physical iOS and Android acceptance remains unverified. |
-| 10.4 Local Save Vault & device pairing | Completed | Saves → Save Vault creates named checkpoints and portable, local-only transfers. Older timelines are backed up before migration to schema 7. |
+| 10.4 Local Save Vault & device pairing | Completed | Saves → Save Vault creates named checkpoints and portable, local-only transfers. Older timelines are backed up before migration to schema 8. |
 | 10.4 Optional account pairing | Partial | Optional account pairing is implemented as local device transfer. Save Vault exports a checksum-verified file or text code. No server account, identity binding, revocation or background sync. |
-| 10.5 Conflict-safe sync | Open | Manual bundles copy one timeline. No synchronized revision graph or branch picker. |
-| 10.6 Mobile packages | Open | Responsive page only. No native packaging or suspension checkpoint flow found. |
-| 10.7 Accessible courts | Partial | toggle96, text recaps, shortcut keys and reduced-motion defaults exist. No complete narrated possession sequence found. |
-| 10.8 Simulation profiling | Partial | worker93, slice8 and device94 expose progress, stops and storage size. Missing elapsed-time profiling and lazy film indexes. |
-| 10.9 Beta rehearsal | Partial | guide100 and verify98 cover guided starts and local diagnostics. Missing consent-based anonymous reports. |
-| 11.0 Platform review | Open | No tested platform matrix and rollback approval. |
-| 11.1 Footwork | Open | No hand selection or weak-side turnover model. |
-| 11.2 Shooting | Partial | training and session100 develop shooting skills, including free throws. Missing separate movement and pull-up drills. |
-| 11.3 Interior game | Partial | Finishing, interior defense and rim coverage exist in skills and routes8. No selectable post sequence or second-defender replay. |
-| 11.4 Off-ball reads | Open | No unit screening priorities or screen-assist accounting found. |
-| 11.5 Foul trouble | Open | rot86 sets shifts without foul thresholds or team bonus rules. |
-| 11.6 Possession playbooks | Partial | call8 and commit8 set situational tactics. No chained reads consuming the shot clock. |
-| 11.7 Adaptive opponents | Partial | Game Lab tracks rival results and offers halftime adjustments. No decaying AI scouting model found. |
-| 11.8 Physical development | Partial | grow4 and practice4 use frame targets and development curves. No dedicated growth-spurt workload plan. |
-| 11.9 Rehab | Partial | injury4 and rehabDay101 cover injuries and staged redshirt recovery. Missing selectable minutes ramp and detailed setback history. |
+| 10.5 Conflict-safe sync | Completed | Manual bundle transfer compares related revisions, dates, funds, wins, archive and clip counts. Keep Local, Replace with Imported and Fork Timeline preserve explicit user choice. Replace first checkpoints the local timeline. No background server sync. |
+| 10.6 Mobile packages | Open | The browser PWA supports offline play. Native packaging, system sharing and suspension recovery remain open. |
+| 10.7 Accessible courts | Completed | Device enables narrated play-by-play. Alt + P, arrow keys, Home, End and Escape navigate a live region and full transcript. Older results use available fields. |
+| 10.8 Simulation profiling | Completed | profile11 times steps and elapsed runs. worker93 leaves existing film cuts on the UI thread. index11 builds and caches the selected season on demand. |
+| 10.9 Beta rehearsal | Completed | First-season guides and verify98 support an opt-in local JSON download. No automated upload, names, notes or seeds. |
+| 11.0 Platform review | Completed | Browser scope covers save recovery, conflict review, offline play, accessible possession logs and opt-in diagnostics. See 10.4 and 10.6 for outstanding distribution work. |
+| 11.1 Footwork | Completed | hands11 and resolve11 use dominant and weak control, defender shading, hand bias and forced turnovers. Box scores track weak-hand losses. |
+| 11.2 Shooting | Completed | Scoring and playmaking practice and session100 train catch-and-shoot, off-dribble pull-up and movement bonuses applied to the matching action. |
+| 11.3 Interior game | Completed | Game Lab calls drop-step, hook, fade and kick-out reads. A second defender can help at the rim and is identified in the transcript. |
+| 11.4 Off-ball reads | Completed | Opening and closing unit screen priorities influence shots. Screen assists are tracked separately from passing assists and contribute to development. |
+| 11.5 Foul trouble | Completed | rot86 and lineup11 apply bench thresholds and disqualifications. resolve11 awards bonus free throws using quarter or college half counters. |
+| 11.6 Possession playbooks | Completed | call8 and commit8 drive opening, second and late reads. Tape records seconds per read, time remaining and clock turnovers. |
+| 11.7 Adaptive opponents | Completed | report11 decays opponent memory with a 90-day half-life. Game Lab previews pressure and a kick-out counter. |
+| 11.8 Physical development | Completed | grow4 measures height velocity. Training workload modifies development and fatigue during growth spurts. |
+| 11.9 Rehab | Completed | injury4, rehabDay101 and recovery11 record injury, clearance, setbacks and conditioning. Three selectable minutes ramps govern the return. |
 | 12.0 Film | Partial | filmRoom6 and favorite6 replay and pin possessions. No unified pass, shift and foul record. |
 | 12.1 Neighborhood pathways / AAU and exposure | Partial | Travel / AAU is a playable level. pickup raises exposure and evaluation uses it. No distinct family-funded travel circuit calendar. |
 | 12.2 Scouting services | Partial | offer4 uses evaluator preferences, visibility and uncertainty. Missing service-specific class quotas. |
