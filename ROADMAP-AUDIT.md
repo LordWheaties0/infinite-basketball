@@ -1,6 +1,6 @@
-# Infinite Basketball 10.2 roadmap audit
+# Infinite Basketball 10.3 roadmap audit
 
-Scope is the single-file game at 93e7080 and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped career features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. This is a code inventory, not acceptance testing of future milestones.
+Scope is the Version 10.3 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. This is a code inventory, not acceptance testing of future milestones.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
@@ -9,7 +9,7 @@ Scope is the single-file game at 93e7080 and its embedded roadmap. Function name
 | 10.1 Save recovery | Partial | recovery100 and restore100 keep one manual IndexedDB copy and restore into a new slot. No named revision chain or automatic pre-upgrade rollback. |
 | 10.2 Persistent Reputation Tags | Completed | earn102, gameTags102 and seasonTags102 update athlete records. Profiles, offers, NIL and annual snapshots use them. |
 | 10.2 Concurrent timelines | Partial | branch4 clones a save. The storage listener pauses stale tabs and save5 checks other100. No ancestry, atomic writer lock or conflict picker. |
-| 10.3 Offline installation | Open | device94 offers browser guidance. No managed cache, service worker or update flow. |
+| 10.3 Offline installation | Completed | manifest.webmanifest and sw.js provide installation, scoped shell caching and offline navigation. install103 shows readiness and prompts for updates. Physical iOS and Android acceptance remains unverified. |
 | 10.4 Account pairing | Open | Local saves only. No account binding or revocation. |
 | 10.5 Conflict-safe sync | Open | Local export and stale-tab protection do not transfer revisions between devices. |
 | 10.6 Mobile packages | Open | Responsive page only. No native packaging or suspension checkpoint flow found. |
