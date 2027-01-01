@@ -1,6 +1,6 @@
-# Infinite Basketball 11.0 roadmap audit
+# Infinite Basketball 12.0 roadmap audit
 
-Scope is the Version 11.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
+Scope is the Version 12.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
@@ -27,16 +27,16 @@ Scope is the Version 11.0 game and offline shell and its embedded roadmap. Funct
 | 11.7 Adaptive opponents | Completed | report11 decays opponent memory with a 90-day half-life. Game Lab previews pressure and a kick-out counter. |
 | 11.8 Physical development | Completed | grow4 measures height velocity. Training workload modifies development and fatigue during growth spurts. |
 | 11.9 Rehab | Completed | injury4, rehabDay101 and recovery11 record injury, clearance, setbacks and conditioning. Three selectable minutes ramps govern the return. |
-| 12.0 Film | Partial | filmRoom6 and favorite6 replay and pin possessions. No unified pass, shift and foul record. |
-| 12.1 Neighborhood pathways / AAU and exposure | Partial | Travel / AAU is a playable level. pickup raises exposure and evaluation uses it. No distinct family-funded travel circuit calendar. |
-| 12.2 Scouting services | Partial | offer4 uses evaluator preferences, visibility and uncertainty. Missing service-specific class quotas. |
-| 12.3 Academic eligibility | Partial | available, annual and offer4 check eligibility, credits and grades. No regional graduation rulebooks. |
-| 12.4 Recruiting visits | Partial | action and offer4 track visits and contact. Pledges lack a complete speaker and confidence history. |
-| 12.5 Scholarship ledger | Partial | compare8 and offer4 compare aid, fees and need. No separate seat budget and award expiration ledger. |
-| 12.6 Junior college | Partial | annual tracks junior years and medical exceptions. No repeated-term credit evaluation. |
-| 12.7 Portal | Partial | recruiting and join support transfers. No conditional seat reservation and expiry queue. |
-| 12.8 Brand and family / NIL | Partial | nil102 uses annual rates, buzz, reputation, agent and workload. Payments run every 28 days. Heavy work adds stress and costs chemistry. No itemized endorsement milestones. |
-| 12.9 Coach carousel | Partial | bench88 and promote88 record staff replacements and continuity. Missing career interviews and buyouts. |
+| 12.0 Film | Completed | filmRoom6 and favorite6 link reads, passes, coverage, screens, fouls, lineups and final scores. Live logs retain all club possessions. Favorites survive season rollover. |
+| 12.1 Neighborhood pathways / AAU and exposure | Completed | summer12 and travel12 run four summer dates, AAU invitations, family and sponsor costs and exposure changes. |
+| 12.2 Scouting services | Completed | reports12 feeds offer4 with regional, national and analytics boards, bias, coverage uncertainty and class quotas. |
+| 12.3 Academic eligibility | Completed | rules12, available and term12 check fictional regional and division GPA and credit requirements. Tutoring and repeat study address warnings. |
+| 12.4 Recruiting visits | Completed | itinerary12 and visit12 track hosted and unofficial travel, speakers, minutes and commitment confidence over time. |
+| 12.5 Scholarship ledger | Completed | seats12, enroll12 and compare8 itemize athletic seats, academic support, net fees, commitments and expiry. |
+| 12.6 Junior college | Completed | graduation12 evaluates junior college film and credits. term12 tracks repeated coursework separately from competition and medical clocks. |
+| 12.7 Portal | Completed | portal12 and reserve12 rank conditional offers. join rechecks eligibility, priority and expiry before a move. |
+| 12.8 Brand and family / NIL | Completed | sign12 and endorse12 use nil102 market quotes, three payouts, goals, fees, family transfers, stress and chemistry. |
+| 12.9 Coach carousel | Completed | Interview after the final, negotiate buyouts and follow successors through bench88 and promote88. move12 carries the coach and deputy to the next program. |
 | 13.0 Tournament selection | Partial | berth87 and finals87 use standings and champions. Missing schedule-strength and bubble explanations. |
 | 13.1 Draft intelligence | Partial | follow86 and scout86 charge for prospect reviews. Missing workout and interview orders. |
 | 13.2 Draft room | Partial | market86 and sign4 support a draft choice and record alternatives. No delegated multi-club selection board. |
