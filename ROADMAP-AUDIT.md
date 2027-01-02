@@ -1,6 +1,6 @@
-# Infinite Basketball 12.0 roadmap audit
+# Infinite Basketball 13.0 roadmap audit
 
-Scope is the Version 12.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
+Scope is the Version 13.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
@@ -37,16 +37,16 @@ Scope is the Version 12.0 game and offline shell and its embedded roadmap. Funct
 | 12.7 Portal | Completed | portal12 and reserve12 rank conditional offers. join rechecks eligibility, priority and expiry before a move. |
 | 12.8 Brand and family / NIL | Completed | sign12 and endorse12 use nil102 market quotes, three payouts, goals, fees, family transfers, stress and chemistry. |
 | 12.9 Coach carousel | Completed | Interview after the final, negotiate buyouts and follow successors through bench88 and promote88. move12 carries the coach and deputy to the next program. |
-| 13.0 Tournament selection | Partial | berth87 and finals87 use standings and champions. Missing schedule-strength and bubble explanations. |
-| 13.1 Draft intelligence | Partial | follow86 and scout86 charge for prospect reviews. Missing workout and interview orders. |
-| 13.2 Draft room | Partial | market86 and sign4 support a draft choice and record alternatives. No delegated multi-club selection board. |
-| 13.3 Pick protections | Open | No conditional future-pick asset or rollover ledger. |
-| 13.4 Three-club trades | Open | package86 and hold89 support one counterparty only. |
-| 13.5 Free agency | Partial | sign4 and extension86 handle payroll and term commitments. Missing competitive bids with options and guarantees. |
-| 13.6 Two-way contracts | Open | No affiliate assignment calendar. |
-| 13.7 International registration | Partial | register86 and duty86 handle staff selections, travel and club absences. Missing player choice between competing finals. |
-| 13.8 Promotion and relegation | Open | No club movement between tiers with contract repricing. |
-| 13.9 Ownership politics | Partial | build86 and sponsor86 cover investment and sponsors. No board votes or bond financing. |
+| 13.0 Tournament selection | Completed | field13, berth87 and finals87 compute a fictional NET-style résumé, automatic bids, the at-large cutoff and replacement order. |
+| 13.1 Draft intelligence | Completed | inspect13 and scout86 charge for evaluations. report13 and board13 combine film, stock changes, positional need and uncertainty. |
+| 13.2 Draft room | Completed | room13, select13 and exchange13 update club boards, contracts and the draft ledger after each selection. |
+| 13.3 Pick protections | Completed | issue13 reserves original picks. room13 resolves top-two, lottery, unprotected and swap obligations once per year. |
+| 13.4 Three-club trades | Completed | package86, hold89, triangle13 and consent13 validate all clubs and expire an incomplete deal without moving assets. |
+| 13.5 Free agency | Completed | bid13 compares rival bids with the offer. fits13 and extension86 count future salary and options. renewDeal13 resolves options. |
+| 13.6 Two-way contracts | Completed | assign13 and affiliate13 use permanent athlete IDs, calendar limits and unavailable86 to prevent double appearances. |
+| 13.7 International registration | Completed | flight13, prepare86 and duty86 check fitness, deadlines, club release payments and exclusive international availability. |
+| 13.8 Promotion and relegation | Completed | pyramid13 handles optional movement between levels 20–22. It preserves the club staff, financial obligations and continental eligibility. |
+| 13.9 Ownership politics | Completed | vote13 funds projects by three-season bonds. fiscal13 and settle13 apply luxury tax, sharing and debt service at rollover. |
 | 14.0 Living / Dynamic Basketball Economy | Completed | cycle104 combines draft supply, unclaimed prospects, three-year media rights, gate receipts and paid fees. Regional offers, NIL, club caps, contract prices and sponsor payouts respond. Market watch shows all four roles the inputs and resulting rates. |
 | 14.1 Staff careers | Partial | branch4 supports role changes. Missing dedicated scout and agent careers. |
 | 14.2 Legacy networks | Partial | succession and promote88 preserve mentor effects and staff changes. Missing linked multigeneration family identities. |
