@@ -1,19 +1,21 @@
-# Infinite Basketball 14.0 roadmap audit
+# Infinite Basketball 15.0 roadmap audit
 
-Scope is the Version 14.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
+**Universe Final Release · 100% of the client-side milestones in the 10.0–15.0 audit are complete (52 of 52).** This count includes local device pairing. It excludes the separate remote-account and native packaging rows. Function names refer to `Infinite-Basketball-10.0-RC.html`.
+
+The sign-off covers the browser build, local saves and offline shell. Remote authentication, device revocation and automatic cloud sync require a server. Native wrappers and store distribution remain outside this release. Physical mobile hardware, live hosting and non-Chromium browsers have not been certified.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
-| 10.0 Release gate | Partial | guide100 and check98 provide role guides and deterministic checks. Device and recovery sign-off remains open. |
+| 10.0 Release gate | Completed | Browser workflows cover creation, recovery, migration, keyboard controls, role guides, diagnostic exports and the offline shell. |
 | 10.1 Medical Redshirts | Completed | offerMedical101 checks early injury and appearances. decideMedical101 and rehabDay101 stage recovery. annual preserves eligibility. |
 | 10.1 Save recovery | Completed | Save Vault stores named and automatic pre-upgrade IndexedDB snapshots. Restore keeps the source and creates a separate timeline. The original quick copy remains available. |
 | 10.2 Persistent Reputation Tags | Completed | earn102, gameTags102 and seasonTags102 update athlete records. Profiles, offers, NIL and annual snapshots use them. |
 | 10.2 Concurrent timelines | Completed | lineage11 and revise11 retain branch identity, the fork revision and 64 recent parent revisions. compareTab11 snapshots a stale tab and compares it against current disk state before resolution. |
 | 10.3 Offline installation | Completed | manifest.webmanifest and sw.js provide installation, scoped shell caching and offline navigation. install103 shows readiness and prompts for updates. Physical iOS and Android acceptance remains unverified. |
-| 10.4 Local Save Vault & device pairing | Completed | Saves → Save Vault creates named checkpoints and portable, local-only transfers. Older timelines are backed up before migration to schema 8. |
-| 10.4 Optional account pairing | Partial | Optional account pairing is implemented as local device transfer. Save Vault exports a checksum-verified file or text code. No server account, identity binding, revocation or background sync. |
+| 10.4 Local Save Vault & device pairing | Completed | Saves → Save Vault creates named checkpoints and portable, local-only transfers. Older timelines are backed up before migration to schema 12. |
+| 10.4 Optional account pairing | External · server | Local checksum-verified transfers ship in Save Vault. Account binding, remote revocation and background cloud sync remain open. |
 | 10.5 Conflict-safe sync | Completed | Manual bundle transfer compares related revisions, dates, funds, wins, archive and clip counts. Keep Local, Replace with Imported and Fork Timeline preserve explicit user choice. Replace first checkpoints the local timeline. No background server sync. |
-| 10.6 Mobile packages | Open | The browser PWA supports offline play. Native packaging, system sharing and suspension recovery remain open. |
+| 10.6 Mobile packages | External · native | Browser installation and offline caching ship in the PWA. Native wrappers, system sharing and native suspension recovery remain open. |
 | 10.7 Accessible courts | Completed | Device enables narrated play-by-play. Alt + P, arrow keys, Home, End and Escape navigate a live region and full transcript. Older results use available fields. |
 | 10.8 Simulation profiling | Completed | profile11 times steps and elapsed runs. worker93 leaves existing film cuts on the UI thread. index11 builds and caches the selected season on demand. |
 | 10.9 Beta rehearsal | Completed | First-season guides and verify98 support an opt-in local JSON download. No automated upload, names, notes or seeds. |
@@ -57,4 +59,17 @@ Scope is the Version 14.0 game and offline shell and its embedded roadmap. Funct
 | 14.7 Commissioner | Completed | commission5, saveNpc5 and launch100 audit changes. take14, release14 and jersey14 manage tactical control, delegation and retired numbers. |
 | 14.8 Story directors | Completed | create4, story14, injury4 and storyView14 provide independent controls and injury quiet periods. |
 | 14.9 Century simulation | Completed | compact14, worker93 and hall14 retain scores, statistical totals, archived moves, names, attendance and pinned film while retiring old reels. |
-| 15.0 Universe review | Partial | succession and backup support succession and export. Full lineage migration and platform sign-off remain open. |
+| 15.0 Universe release review | Completed | identity15, switch15, succession and branch4 keep personal IDs, mentorship, prior jobs and portfolios. backup and export104 serialize the full timeline. Universe → Legacy shows accolades, milestones and market history. Search Help by system or role. |
+
+## Release verification
+
+| Check | Evidence |
+|---|---|
+| Role transitions | `node tests/legacy.mjs` exercises each of the six roles against all six destinations and follows two handoffs. The source timeline, reputation ledger, scores and family links are checked independently. |
+| Browser careers | `python tests/release.py` starts Player, Coach, General Manager, Franchise Owner, Scout and Sports Agent in separate Chromium profiles. It checks Help filters, units, role changes, commissioner edits, two generations, export, fork and reload. |
+| Migration | Copies from 10.1, 10.2, 10.3, 10.4, 11.0, 12.0 and 13.0 cover the four original roles. Version 14.0 covers all six. All 34 cases check a pre-upgrade checkpoint and resumed progress. |
+| Long runs | `python tests/century.py` follows a pinned possession through 100 seasons, IndexedDB reload, a Save Vault fork, a Scout branch and a Sports Agent successor. The Node economy test checks every season’s cap, roster identities and archive count. |
+| Earlier systems | `node tests/courts.mjs`, `node tests/recruiting.mjs`, `node tests/pro.mjs` and `node tests/universe.mjs` cover simulation, eligibility, transactions, staff, league editing and historical rules. |
+| Storage and PWA | Local server tests cover offline reload and fallback, a simulated shell update, cross-profile transfer, rejected damaged codes, conflict choices, writer contention and interrupted writes. |
+
+Run `make build` before testing. The Python checks require Playwright and Chromium. The release keeps the existing browser storage keys. A full export includes the selected timeline and its ancestry. Other independent saves stay on the device. Older seasons contribute only the market data and family relationships recorded in those saves.

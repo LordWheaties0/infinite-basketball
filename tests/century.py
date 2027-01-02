@@ -49,6 +49,11 @@ def century(page):
         compact:g.book.past.filter(h => h.compact14).length,
         bytes:new Blob([JSON.stringify(g)]).size, profile:g.book.profile11})"""))
     assert run("g.year===101 && g.book.past.length===100")
+    assert run("""g.book.past.every(h => h.market15.year === h.y &&
+        h.market15.rate >= .72 && h.market15.rate <= 1.35 &&
+        h.cap15 >= 878 && h.cap15 <= 2255)""")
+    assert run("new Set(g.teams.flat().map(m=>m.uid)).size===96")
+    assert run("legacySummary15(g).cycles.length===101")
     assert run("g.book.past.at(-1).compact14.attendance") == before[3]
     assert run(snapshot) == before
     assert run("g.u14.moves.concat(g.book.moves).some(z => z[2]==='First transaction')")
@@ -71,6 +76,21 @@ def century(page):
     page.get_by_role("button", name="Fork Timeline", exact=True).click()
     assert run("queue104")
     assert run(snapshot) == before
+    honors = run("JSON.stringify(hall14(g))")
+    ledger = run("JSON.stringify(g.u14.memories)")
+    run("branch4(4)")
+    run("retireDialog()")
+    page.select_option("#nextJob15", "5")
+    page.select_option("#nextType", "3")
+    page.click('button:text-is("Retire and branch")')
+    assert run("queue104")
+    page.reload()
+    page.wait_for_function("ready104 && g && g.job===5")
+    assert run("JSON.stringify(hall14(g))") == honors
+    assert run("JSON.stringify(g.u14.memories)") == ledger
+    assert run(snapshot) == before
+    run("open14()")
+    assert "101 recorded years" in page.inner_text("main")
 
 
 if __name__ == "__main__":
