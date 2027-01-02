@@ -1,5 +1,5 @@
 // make build refreshes this revision whenever the shell or worker changes.
-const revision = '7c75a38b0b6d91bf6073b869169d138c282263696c0872d59cde01255f3ff80e'
+const revision = 'a896cff89a335c7c7c300f47dba0f60241c8314f63bff7d9ba001822683eea59'
 const prefix = 'infinite-basketball:' + self.registration.scope + ':'
 const cacheName = prefix + revision
 const assets = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']

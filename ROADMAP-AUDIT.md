@@ -1,6 +1,6 @@
-# Infinite Basketball 13.0 roadmap audit
+# Infinite Basketball 14.0 roadmap audit
 
-Scope is the Version 13.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
+Scope is the Version 14.0 game and offline shell and its embedded roadmap. Function names point into `Infinite-Basketball-10.0-RC.html`. Completed refers to the shipped features. Partial means code supports part of a target. Open means I found no implementation of its defining behavior. Release reviews require evidence beyond source inspection. Completion covers the client-side scope. Physical device certification, server accounts and native distribution remain separate.
 
 | Version and target | Status | Evidence and remaining work |
 |---|---|---|
@@ -47,14 +47,14 @@ Scope is the Version 13.0 game and offline shell and its embedded roadmap. Funct
 | 13.7 International registration | Completed | flight13, prepare86 and duty86 check fitness, deadlines, club release payments and exclusive international availability. |
 | 13.8 Promotion and relegation | Completed | pyramid13 handles optional movement between levels 20–22. It preserves the club staff, financial obligations and continental eligibility. |
 | 13.9 Ownership politics | Completed | vote13 funds projects by three-season bonds. fiscal13 and settle13 apply luxury tax, sharing and debt service at rollover. |
-| 14.0 Living / Dynamic Basketball Economy | Completed | cycle104 combines draft supply, unclaimed prospects, three-year media rights, gate receipts and paid fees. Regional offers, NIL, club caps, contract prices and sponsor payouts respond. Market watch shows all four roles the inputs and resulting rates. |
-| 14.1 Staff careers | Partial | branch4 supports role changes. Missing dedicated scout and agent careers. |
-| 14.2 Legacy networks | Partial | succession and promote88 preserve mentor effects and staff changes. Missing linked multigeneration family identities. |
-| 14.3 Rivalries | Partial | rivals8 tracks margins and close games. earn102 creates headlines. No fact and rumor model with relationship decay. |
-| 14.4 Historical sandbox | Open | commission5 creates alternate saves but lacks era-specific historical rules. |
-| 14.5 League editor | Partial | clean92 and league92 validate custom invitational data. No career conference and calendar editor. |
-| 14.6 Community exchange | Partial | stage97 and install97 preview local packs and retain a prior version. Missing subscriptions, licenses and reporting. |
-| 14.7 Commissioner | Partial | commission5, saveNpc5 and expansion100 support edited branches and expansion. Missing full intervention history and control handback. |
-| 14.8 Story directors | Partial | create4 separates director, difficulty and information. injury4 limits events. Missing independent life-detail and event-frequency controls. |
-| 14.9 Century simulation | Partial | slice8, directory5 and yearbook5 support long runs and history. Century-scale compaction and pinned-film integrity remain unverified. |
+| 14.0 Living / Dynamic Basketball Economy | Completed | cycle104 and era retain the Dynamic Basketball Economy. Historical profiles scale salary caps and NIL. |
+| 14.1 Staff careers | Completed | branch4, staffView14 and work14 retain former contacts, separate portfolios and commissions, and award career milestones. |
+| 14.2 Legacy networks | Completed | succession, inherit14 and promote88 preserve birth dates, mentor and family links, inherited traits, reputation and coaching succession. |
+| 14.3 Rivalries | Completed | encounter14, earn102 and memory14 keep incident IDs, playoff history, stories and decaying rivalry heat. |
+| 14.4 Historical sandbox | Completed | eraBranch14 and rules14 change court and market behavior without changing the parent timeline. |
+| 14.5 League editor | Completed | clean92, validate14 and applyLeague14 validate IDs, rosters, rules and calendars. After opening day, edits wait until rollover. |
+| 14.6 Community exchange | Completed | stage97 and install14 check creator, revision and license, track local subscriptions and keep approved versions. Updates require manual file import. |
+| 14.7 Commissioner | Completed | commission5, saveNpc5 and launch100 audit changes. take14, release14 and jersey14 manage tactical control, delegation and retired numbers. |
+| 14.8 Story directors | Completed | create4, story14, injury4 and storyView14 provide independent controls and injury quiet periods. |
+| 14.9 Century simulation | Completed | compact14, worker93 and hall14 retain scores, statistical totals, archived moves, names, attendance and pinned film while retiring old reels. |
 | 15.0 Universe review | Partial | succession and backup support succession and export. Full lineage migration and platform sign-off remain open. |
